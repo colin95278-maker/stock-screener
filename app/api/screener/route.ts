@@ -1,6 +1,8 @@
 import { readFileSync, writeFileSync, existsSync } from "fs";
 import { join } from "path";
 
+export const maxDuration = 60;
+
 const FMP_KEY = process.env.FMP_API_KEY || "";
 const BASE = "https://financialmodelingprep.com/stable";
 
